@@ -318,7 +318,6 @@ DSBD.STUDENTS=[
 {n:"Marcos Antonio Schreiner",l:"phd",img:"img/people/marcos-schreiner.webp",pt:"Doutorando no PPGInf, trabalha com Concept Drift.",en:"PhD student in PPGInf, working on concept drift."},
 {n:"Renan Escribano",l:"phd",img:"img/people/renan-escribano.webp",pt:"Doutorando no PPGInf, trabalha com calibração de modelos de visão computacional.",en:"PhD student in PPGInf, working on calibration of computer vision models."},
 {n:"Ruanitto Docini",l:"phd",img:"img/people/ruanitto-docini.webp",pt:"Doutorando no PPGInf, trabalha com Text-to-SQL.",en:"PhD student in PPGInf, working on Text-to-SQL."},
-{n:"Eloiza Rosseto",l:"ms",img:"img/people/eloiza.webp",pt:"Mestranda. Detecção de traços de ataque com aprendizado de máquina.",en:"Master's student. Detecting attack traces with machine learning."},
 {n:"Felipe Turetti Peruci",l:"ms",img:"img/people/felipe-peruci.webp",pt:"Mestrando no PPGInf, trabalha com visão computacional.",en:"Master's student in PPGInf, working on computer vision."},
 {n:"Paulo Luza",l:"ms",img:"img/people/paulo-luza.webp",pt:"Mestrando no PPGInf, pesquisa técnicas de compressão de modelos de Deep Learning.",en:"Master's student in PPGInf, researching model compression techniques for Deep Learning."},
 {n:"Esdras Zultanski Araujo",l:"ms",img:"img/people/esdras-araujo.webp",pt:"Mestrando no PPGInf, trabalha com aprendizagem de máquina.",en:"Master's student in PPGInf, working on machine learning."},
@@ -343,6 +342,7 @@ DSBD.PAST=[
 {n:"Barbara Santos",img:"img/people/barbara-santos.webp",pt:"Graduação em Informática Biomédica, visualização de dados de alta dimensão",en:"Biomedical Informatics undergrad, high-dimensional data visualization"},
 {n:"Erick Cardoso",img:"img/people/erick-cardoso.webp",pt:"Graduação em Ciência da Computação, Deep Learning",en:"CS undergrad, Deep Learning"},
 {n:"Nadia Lobkov",img:"img/people/nadia-lobkov.webp",pt:"Graduação em Ciência da Computação, divulgação digital dos projetos do laboratório",en:"CS undergrad, digital outreach of the lab's projects"},
+{n:"Eloiza Rossetto dos Santos",img:"img/people/eloiza.webp",pt:"Mestrado, PPGInf/UFPR (2026). Dissertação: Similaridade Estrutural e Consistência de Rótulos em Famílias de Malware Android",en:"Master's, PPGInf/UFPR (2026). Dissertation: Similaridade Estrutural e Consistência de Rótulos em Famílias de Malware Android"},
 {"n": "Everton F. Baro", "img": "img/people/everton-baro.webp", "pt": "Doutorado, PPGInf/UFPR (2024). Tese: Predição de internações a partir de dados de planos de saúde por métodos de aprendizagem supervisionada", "en": "PhD, PPGInf/UFPR (2024). Thesis: Predição de internações a partir de dados de planos de saúde por métodos de aprendizagem supervisionada"},
 {n:"Daniel Pimenta Furtado",img:"img/people/daniel-furtado.webp",pt:"Projeto De Olho nos Corais: classificação e segmentação de imagens de recifes",en:"Keeping an Eye on the Corals project: reef image classification and segmentation"},];
 
